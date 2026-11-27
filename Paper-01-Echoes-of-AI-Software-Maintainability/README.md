@@ -68,3 +68,82 @@ Within the scope of this experiment, researchers found no consistent warning sig
 **Faster code generation does not automatically mean better software maintainability.**
 
 Software development should be evaluated not only by coding speed but also by how easily other developers can understand, modify, and extend the resulting code.
+
+
+
+# Introduction — AI Assistants and Software Maintainability
+
+## 1. Background
+
+Generative AI is transforming software development through Large Language Models (LLMs).
+
+Popular AI coding tools include:
+
+- **GitHub Copilot:** An IDE-integrated code completion assistant.
+- **ChatGPT:** A general-purpose AI tool that supports programming through conversation.
+
+Several empirical studies suggest that working with AI assistants can improve developer productivity.
+
+## 2. Risks of AI-Assisted Code Generation
+
+Previous research has identified several risks associated with AI-generated code:
+
+1. Incorrect code generation.
+2. Introduction of security vulnerabilities.
+3. Unnecessarily complex code.
+4. Reduced software maintainability.
+
+**Research Focus:** This study primarily investigates how AI-assisted development affects software maintenance and evolution.
+
+## 3. Why Is Maintainability Important?
+
+Modern software development increasingly involves both human-generated and AI-generated code.
+
+Microsoft, Meta, and Google have publicly reported that approximately one-third of their new code is AI-generated.
+
+As AI-generated code increases, maintaining and modifying software becomes increasingly important.
+
+Developers must remain capable of manually understanding and evolving source code, regardless of whether it was written by humans or AI.
+
+## 4. Research Methodology Overview
+
+The researchers conducted a preregistered, two-phase controlled experiment.
+
+### Phase 1 — Initial Development
+
+- Participants extended a Java web application.
+- Some used AI assistants, while others worked without AI assistance.
+
+### Phase 2 — Manual Code Evolution
+
+- New participants received the solutions from Phase 1.
+- They modified the existing code without using AI assistants.
+- Researchers evaluated how easily developers could add new features.
+
+### Evaluation Metrics
+
+- **Maintainability:** Ease of understanding and modifying existing code.
+- **CodeHealth:** Code quality measurement using CodeScene.
+- **Test Coverage:** Measurement of how much code is covered by tests.
+- **Perceived Productivity:** Developers' own assessment of their productivity using the SPACE framework.
+
+## 5. Main Findings
+
+### Phase 1 — Initial Development
+
+- AI assistants reduced median task completion time by **30.7%**.
+- Habitual AI users showed an estimated **55.9% speedup**.
+
+### Phase 2 — Manual Code Evolution
+
+- No clear evidence that AI-assisted code was easier to evolve manually.
+- No significant differences in CodeHealth.
+- Any observed speed advantage was small and statistically unreliable.
+
+Bayesian analysis suggested a possible small CodeHealth improvement for code originally developed with AI by habitual AI users.
+
+## 6. Rise of Coding Agents
+
+Coding agents represent a newer generation of AI assistants.
+
+Unlike traditional code completion tools, they can autonomously generate code based on a developer
