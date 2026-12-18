@@ -1,4 +1,4 @@
-# Research 02 – The Fourth Revolution: How the Infosphere Is Reshaping Human Reality
+# Research 12 – The Fourth Revolution: How the Infosphere Is Reshaping Human Reality
 
 ## 1. Research Information
 
